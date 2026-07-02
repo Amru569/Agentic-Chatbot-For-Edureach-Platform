@@ -39,19 +39,17 @@ An intelligent college counseling platform that helps prospective students explo
 
 ## 🏠 Home Page
 
-<img src="./screenshots/homepage.png" width="100%" />
 
 ---
 
 ## 🤖 AI Counselor
 
-<img src="./screenshots/chatbot.png" width="100%" />
+
 
 ---
 
 ## 🔐 Login Page
 
-<img src="./screenshots/login.png" width="100%" />
 
 ---
 
